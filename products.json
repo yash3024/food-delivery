@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "name": "Double Chicken Burger",
+        "price": "Rs 199.00",
+        "image": "images/burger.png"
+    },
+    {
+        "id": 2,
+        "name": "Veggie Pizza",
+        "price": "Rs 299.00",
+        "image": "images/pizza.png"
+    },
+    {
+        "id": 3,
+        "name": "Fried Chicken",
+        "price": "Rs 249.00",
+        "image": "images/fried-chicken.png"
+    },
+    {
+        "id": 4,
+        "name": "Chicken Roll",
+        "price": "RS 99.00",
+        "image": "images/chicken-roll.png"
+    },
+    {
+        "id": 5,
+        "name": "Sub Sandwich",
+        "price": "Rs 199.00",
+        "image": "images/sandwich.png"
+    },
+    {
+        "id": 6,
+        "name": "Paneer Roll",
+        "price": "Rs 79.00",
+        "image": "images/chicken-roll.png"
+    },
+    {
+        "id": 7,
+        "name": "Chicken Lasagna",
+        "price": "Rs 249.00",
+        "image": "images/lasagna.png"
+    },
+    {
+        "id": 8,
+        "name": "Italian Spaghetti",
+        "price": "Rs 299.00",
+        "image": "images/spaghetti.png"
+    },
+    {
+        "id": 9,
+        "name": "Spring Roll",
+        "price": "Rs 149.00",
+        "image": "images/spring-roll.png"
+    }
+]

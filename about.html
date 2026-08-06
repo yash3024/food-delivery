@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Foodie</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <script defer src="main.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar flex between wrapper gap-4">
+            <a href="index.html" class="logo">Foodie...</a>
+
+            <ul class="navlist flex gap-3">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html" style="color: var(--gold-finger);">About Us</a></li>
+                <li><a href="contact.html">Contacts</a></li>
+            </ul>
+
+            <div class="desktop-action flex gap-2">
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-value">0</span>
+                </a>
+                <a href="#" class="btn">
+                    Sign in &nbsp; <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                </a>
+                <a href="#" class="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </a>
+            </div>
+
+            <ul class="mobile-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html" style="color: var(--gold-finger);">About Us</a></li>
+                <li><a href="contact.html">Contacts</a></li>
+                <li>
+                    <a href="#" class="btn">
+                        Sign in &nbsp; <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="cart-tab">
+        <h3>Your Cart</h3>
+
+        <div class="cart-list">
+        </div>
+
+        <div class="total-container">
+            <h4>Total:</h4>
+            <h4 class="cart-total">Rs 0</h4>
+        </div>
+
+        <div class="btn-container flex gap-2">
+            <a href="#" class="btn close-btn">Close</a>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+    </div>
+
+    <main>
+        <section>
+            <div class="wrapper p-top-small flex gap-4">
+                <div class="image-container">
+                    <img src="images/delivery-boy.png" alt="Who we are">
+                </div>
+
+                <div class="content">
+                    <h5>Who We Are?</h5>
+                    <h2>Delivering Happiness, <br>One Meal at a Time</h2>
+                    <p class="para">
+                        Welcome to Foodie, where passion meets the plate. We are more than just a food delivery service;
+                        we are a community of food lovers dedicated to bringing the city's best flavors right to your
+                        doorstep.
+                    </p>
+                    <p class="para">
+                        Our journey began with a simple idea: that everyone deserves access to delicious, high-quality
+                        food without the hassle. We partner with the finest local chefs and restaurants to ensure that
+                        every bite you take is a memorable experience.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrapper p-top-small flex gap-4 reverse-mobile">
+                <div class="content">
+                    <h5>Visionaries</h5>
+                    <h2>Meet Our Founders</h2>
+                    <p class="para">
+                        Foodie was conceptualized and brought to life by <strong>Priyesh Prasoon</strong> and
+                        <strong>Yash Sharma</strong>.
+                    </p>
+                    <p class="para">
+                        Currently pursuing their 2nd year of B.Tech at the prestigious <strong>Vellore Institute of
+                            Technology, Chennai</strong>, this duo combines technical expertise with a genuine love for
+                        solving real-world problems. Their vision is to revolutionize the way students and professionals
+                        experience food delivery by merging cutting-edge technology with user-centric design.
+                    </p>
+                    <div class="flex gap-2 mt-one-half">
+                        <a href="https://in.linkedin.com/" class="social-icon"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="image-container">
+                    <img src="images/founder.png" alt="Priyesh and Yash">
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrapper p-top-small">
+                <div class="text-center">
+                    <h5>Our Promise</h5>
+                    <h2>Why Choose Us?</h2>
+                    <p class="para m-auto">
+                        In a world full of options, here is why Foodie stands out from the crowd.
+                    </p>
+                </div>
+
+                <div class="why-us-container mt-4">
+                    <ul class="why-us-list">
+                        <li>
+                            <div class="icon-box"><i class="fa-solid fa-bolt"></i></div>
+                            <div>
+                                <h4>Lightning Fast Delivery</h4>
+                                <p>We understand hunger doesn't wait. Our optimized logistics ensure your food arrives
+                                    hot and fresh, faster than ever.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon-box"><i class="fa-solid fa-leaf"></i></div>
+                            <div>
+                                <h4>Fresh & Quality Ingredients</h4>
+                                <p>We maintain strict quality checks. Our partners are selected based on their
+                                    commitment to hygiene and fresh ingredients.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon-box"><i class="fa-solid fa-wallet"></i></div>
+                            <div>
+                                <h4>Student-Friendly Pricing</h4>
+                                <p>Founded by students, for everyone. We offer the best competitive prices and exclusive
+                                    deals without compromising quality.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon-box"><i class="fa-solid fa-headset"></i></div>
+                            <div>
+                                <h4>24/7 Customer Support</h4>
+                                <p>Have an issue? Our dedicated support team is always available to ensure your dining
+                                    experience is flawless.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrapper p-top">
+                <div class="text-center">
+                    <h5>Our Subscribe</h5>
+                    <h2>Subscribe to Our Newsletter</h2>
+                    <p class="para m-auto">
+                        We recommend you to subscribe our newspaper, drop your email below to get daily update about us.
+                    </p>
+                    <label class="input-container flex">
+                        <input type="email" name="email" id="email" placeholder="Enter your email address"
+                            autocomplete="off">
+                        <a href="#" class="btn">Subscribe</a>
+                    </label>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!--FOOTER PART-->
+    <footer>
+        <div class="footer-container">
+            <div class="flex wrapper gap-4">
+                <div class="footer-wrapper">
+                    <a href="#" class="logo">Foodie...</a>
+                    <p class="mt-one-half">
+                        We will fill your tummy with delicious<br>
+                        food with fast delivery.
+                    </p>
+                    <div class="flex gap-2 mt-one-half">
+                        <a href="https://www.facebook.com/" class="social-icon">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://x.com/" class="social-icon">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a href="https://www.instagram.com/" class="social-icon">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://workspace.google.com/products/chat/" class="social-icon">
+                            <i class="fa-brands fa-google-plus-g"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <ul class="footer-wrapper">
+                    <li>
+                        <h4>Our Menu</h4>
+                    </li>
+                    <li class="mt-one-half">
+                        <a href="#" class="footer-link">Special</a>
+                    </li>
+                    <li class="mt-one-half">
+                        <a href="#" class="footer-link">Popular</a>
+                    </li>
+                    <li class="mt-one-half">
+                        <a href="#" class="footer-link">Category</a>
+                    </li>
+                </ul>
+
+                <ul class="footer-wrapper">
+                    <li>
+                        <h4>Company</h4>
+                    </li>
+                    <li class="mt-one-half">
+                        <a href="about.html" class="footer-link">Why foodie?</a>
+                    </li>
+                    <li class="mt-one-half">
+                        <a href="contact.html" class="footer-link">Partner with us</a>
+                    </li>
+                    <li class="mt-one-half">
+                        <a href="about.html" class="footer-link">About Us</a>
+                    </li>
+                    <li class="mt-one-half">
+                        <a href="#" class="footer-link">FAQ's</a>
+                    </li>
+                </ul>
+
+                <ul class="footer-wrapper">
+                    <li>
+                        <h4>Support</h4>
+                    </li>
+                    <li class="mt-one-half">
+                        <a href="#" class="footer-link">Account</a>
+                    </li>
+                    <li class="mt-one-half">
+                        <a href="contact.html" class="footer-link">Support Center</a>
+                    </li>
+                    <li class="mt-one-half">
+                        <a href="contact.html" class="footer-link">Feedback</a>
+                    </li>
+                    <li class="mt-one-half">
+                        <a href="contact.html" class="footer-link">Contacts</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
